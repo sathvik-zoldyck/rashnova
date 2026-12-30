@@ -5,7 +5,7 @@
 - **[README](README.md):** what Rashnova does, how to install it and how to check the download.
 - **[Known limits](KNOWN_LIMITS.md):** what Rashnova does not do, or does not do yet. Many
   questions are answered there.
-- **[FAQ on the website](https://www.alcyonesecure.com/faq).**
+- **[FAQ on the website](https://alcyonesecure.in/faq).**
 
 **Still stuck?** Write to **support@alcyonesecure.com**. Tell us your Rashnova version (Settings),
 your Windows version, what you did and what you saw. A screenshot of an error message helps.

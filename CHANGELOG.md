@@ -3,6 +3,72 @@
 Every released version of Rashnova, newest first. Installers and their SHA-256 are attached to
 each [release](https://github.com/sathvik-zoldyck/rashnova/releases).
 
+## 1.3.2 (2026-12-30)
+
+A security and accuracy update for everyone on 1.3.1 and earlier. What Rashnova already does, it
+now does more completely, and it is harder to stop or mislead.
+
+### The record is more complete
+
+- **Commands and PowerShell scripts are no longer missed in a session.** When the program that opened
+  a command window had already closed, or the command was over in less than a second, its command line
+  or script could be left out. Now they are recorded. Long scripts are kept in one piece.
+- **External hard disks count as carried.** Copying files to a portable disk plugged in while Rashnova
+  runs is now recorded like copying to a USB stick, and so are copies hidden behind another file's name.
+- **Changes to the computer's clock are recorded** with Always On too, not only in a session. Waiting
+  times inside Rashnova no longer depend on that clock.
+- **Reports open in seconds, and look at the right hours of Windows' own logs.** On some computers a
+  report took up to a minute. And what Windows itself had noted against the recorder during a session
+  could be left out of its report, depending on the computer's time zone; now it is there.
+- **Failed sign-ins** over the network and across several accounts are recognised.
+- **Nothing serious is lost when the disk is full or a file is held.** It waits, is written when it
+  can be, and the record says how long that took.
+- **A PC that is rarely restarted keeps its record.** Where Rashnova had run for more than 35 days without
+  a restart, its clean-up could remove the file it was still writing, recent days included. It never
+  touches that file now, and counts a file's age from its last entry.
+
+### Old recordings are yours to clear
+
+- What is recorded after a session is kept until you decide. Once it is past its keeping time, Settings,
+  Privacy and data, shows how much there is and lets you ask for it to be cleared.
+- Asking needs your PIN and deletes nothing yet. It takes seven days, a notification says so every day, and
+  "Keep them" stops it without a PIN. Recent recordings cannot be cleared this way, and the record says who asked.
+- "Delete all data" is refused by the recorder itself during a session, and when it is refused the app says so.
+
+### Harder to stop or mislead
+
+- Programs are judged by where they are, not by what they are called.
+- When recording is interrupted from outside, it starts again and the record says so.
+- Having a developer tool open no longer closes Rashnova, and no longer raises an alert.
+- The folder that holds the record is checked more strictly when Rashnova is installed and when it starts.
+- The channel between the app and its recorder refuses the network.
+- Repairing the installation needs an administrator.
+- Damaged or made-up files get a clear answer in Proof and Origin, and cannot use up the memory.
+
+### Fewer false alerts
+
+- **"Chain broken" after about 35 days is fixed.** Rashnova removes parts of the record that are past their
+  keeping time, and its own check then took the missing part for tampering. Every version up to 1.3.1 did
+  this. Now each removal is written in the record before it happens, and the check accepts only those; a
+  part that anyone else removes is still reported. If your record was trimmed by an older version, it says
+  so once. Alarms an older version already wrote stay in the record: nothing in it is ever changed.
+- Words are read whole and places are read properly, so an ordinary name that happens to contain a
+  sensitive one no longer raises an alert.
+- A recorder that was updated or restarted is no longer reported as a power cut.
+- Command windows no longer count as something that "touched the recorder" in a report on computers
+  where Windows logs every program.
+- Small corrections Windows makes to its own clock are no longer rated high.
+
+### Also
+
+- Microsoft's .NET 10 security update of December 2026 (10.0.16) is inside the installer.
+- Rashnova's website is now https://alcyonesecure.in . Your account stays the same.
+
+### Upgrading
+
+**From any earlier version:** download and install 1.3.2 over it. Your record, PIN and settings are
+kept. If Windows asks for "Rashnova-1.3.0.msi" during the upgrade, see [Known limits](KNOWN_LIMITS.md).
+
 ## 1.3.1 (2026-11-21)
 
 An update for 1.3.0 that installs and runs more cleanly alongside antivirus software, raises fewer

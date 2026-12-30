@@ -15,7 +15,7 @@
 [![Licence](https://img.shields.io/badge/licence-proprietary-555555?style=flat-square&labelColor=111111)](LICENSE)
 
 [**Unduh**](https://github.com/sathvik-zoldyck/rashnova/releases/latest) ·
-[**Situs web**](https://www.alcyonesecure.com) ·
+[**Situs web**](https://alcyonesecure.in) ·
 [**Batasan yang diketahui**](KNOWN_LIMITS.md) ·
 [**Privasi**](#privacy) ·
 [**Keamanan**](SECURITY.md)
@@ -179,7 +179,7 @@ langsung (Monitor Now), atau buka laporan terakhir.
 
 <sub>Tangkapan layar menampilkan Rashnova dengan sesi contoh (pengguna fiktif, "Riya").</sub>
 
-**Baru di 1.3.1:** terpasang lebih mulus berdampingan dengan antivirus, lebih sedikit peringatan palsu, Origin yang lebih kuat (alat AI yang menurut file itu dipakai untuk membuatnya, versi-versi lama sebuah PDF, dan Seal this check), serta ketentuan Rashnova yang dinyatakan dengan jelas untuk manusia dan alat AI. Lihat [catatan perubahan](CHANGELOG.md).
+**Baru di 1.3.2:** catatan yang lebih lengkap, rekaman lama yang dapat Anda minta untuk dihapus, perekam yang lebih sulit dihentikan atau dikelabui, lebih sedikit peringatan palsu, dan pembaruan keamanan Desember dari Microsoft untuk .NET 10. Lihat [catatan perubahan](CHANGELOG.md).
 
 <a name="never"></a>
 ## Yang tidak pernah direkam
@@ -224,19 +224,19 @@ dan menyala lagi sendiri setelah restart.
 
 | File | Untuk |
 | --- | --- |
-| **`Rashnova-1.3.1.msi`** | Semua orang. Memasang Rashnova dengan salinan .NET 10 miliknya sendiri, jadi tidak ada yang perlu dipasang lebih dulu. |
+| **`Rashnova-1.3.2.msi`** | Semua orang. Memasang Rashnova dengan salinan .NET 10 miliknya sendiri, jadi tidak ada yang perlu dipasang lebih dulu. |
 | `SHA256SUMS.txt` | SHA-256 setiap file, untuk memeriksa unduhan Anda. |
 
-1. Unduh `Rashnova-1.3.1.msi` dari [rilis terbaru](https://github.com/sathvik-zoldyck/rashnova/releases/latest). Jika browser Anda mengatakan file ini jarang diunduh, pilih **Keep** (langkah untuk tiap browser ada di [batasan yang diketahui](KNOWN_LIMITS.md)).
+1. Unduh `Rashnova-1.3.2.msi` dari [rilis terbaru](https://github.com/sathvik-zoldyck/rashnova/releases/latest). Jika browser Anda mengatakan file ini jarang diunduh, pilih **Keep** (langkah untuk tiap browser ada di [batasan yang diketahui](KNOWN_LIMITS.md)).
 2. **Periksa file-nya** (disarankan). Di PowerShell:
    ```powershell
-   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.1.msi"
+   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.2.msi"
    ```
    Hash harus sama persis dengan yang ada di `SHA256SUMS.txt` dan di catatan rilis.
 3. Jalankan. Windows SmartScreen menampilkan **"Windows protected your PC"** dengan penerbit tidak dikenal, karena
    penginstal belum ditandatangani secara digital (lihat [batasan yang diketahui](KNOWN_LIMITS.md)). Pilih
    **More info**, lalu **Run anyway**.
-4. Setujui [ketentuan lisensi](https://www.alcyonesecure.com/terms), pasang, lalu buka Rashnova.
+4. Setujui [ketentuan lisensi](https://alcyonesecure.in/terms), pasang, lalu buka Rashnova.
 5. Atur PIN, lalu pilih tetap merekam hanya saat sesi (bawaan) atau menyalakan perekaman terus-menerus.
 
 
@@ -245,7 +245,7 @@ dan menyala lagi sendiri setelah restart.
 > Mematikan perekaman terus-menerus tidak pernah memerlukan PIN.
 
 
-**Sebelumnya memakai versi Rashnova yang lebih lama?** Pasang 1.3.1 di atasnya; catatan, PIN, dan pengaturan Anda tetap ada. **Sebelumnya memakai BlackBox 1.0.1?** Rashnova adalah nama baru BlackBox. Unduh dan pasang 1.3.1.
+**Sebelumnya memakai versi Rashnova yang lebih lama?** Pasang 1.3.2 di atasnya; catatan, PIN, dan pengaturan Anda tetap ada. **Sebelumnya memakai BlackBox 1.0.1?** Rashnova adalah nama baru BlackBox. Unduh dan pasang 1.3.2.
 
 <a name="requirements"></a>
 ## Persyaratan sistem
@@ -259,7 +259,7 @@ dan menyala lagi sendiri setelah restart.
 
 - **Lokal lebih dulu.** Catatan ditulis dan disimpan di komputer Anda. Akun bersifat opsional, dan
   Rashnova tidak mengirim data penggunaan.
-- **Beberapa permintaan kecil,** tidak satu pun membawa isi catatan Anda: pemeriksaan harian ke alcyonesecure.com untuk
+- **Beberapa permintaan kecil,** tidak satu pun membawa isi catatan Anda: pemeriksaan harian ke alcyonesecure.in untuk
   versi baru; selama sesi, pemeriksaan waktu ke server waktu Microsoft; saat Anda membuat bukti, sidik jari bergaram (tidak
   pernah filenya) ke layanan stempel waktu publik dan kalender Bitcoin; di Origin, nomor blok Bitcoin, hanya saat Anda
   memintanya; dan, hanya jika Anda masuk, data masuk dan paket Anda.
@@ -288,7 +288,7 @@ Daftar lengkap, dengan alasan dan rencana untuk masing-masing (dalam bahasa Ingg
 <a name="updates"></a>
 ## Pembaruan
 
-Sekali sehari Rashnova memeriksa alcyonesecure.com untuk versi baru dan memberi tahu Anda jika ada. Anda sendiri yang
+Sekali sehari Rashnova memeriksa alcyonesecure.in untuk versi baru dan memberi tahu Anda jika ada. Anda sendiri yang
 mengunduh dan memasangnya; catatan, PIN, dan pengaturan Anda tetap tersimpan. Setiap versi dipublikasikan di sini beserta
 catatan rilis dan SHA-256-nya. Lihat [log perubahan](CHANGELOG.md).
 
@@ -304,7 +304,7 @@ catatan rilis dan SHA-256-nya. Lihat [log perubahan](CHANGELOG.md).
 ## Lisensi
 
 Rashnova adalah perangkat lunak berpemilik, gratis digunakan di perangkat milik Anda atau yang berwenang Anda awasi.
-Lihat [LICENSE](LICENSE) dan [ketentuan](https://www.alcyonesecure.com/terms) (dalam bahasa Inggris; itulah yang
+Lihat [LICENSE](LICENSE) dan [ketentuan](https://alcyonesecure.in/terms) (dalam bahasa Inggris; itulah yang
 berlaku). Dokumen dan gambar di repositori ini © Alcyone Secure LLP. Rashnova tidak boleh direkayasa balik, didekompilasi, atau disalin, baik oleh seseorang maupun oleh alat AI atas namanya; [AGENTS.md](AGENTS.md) menyatakan hal ini untuk agen AI.
 
 ---
@@ -313,7 +313,7 @@ berlaku). Dokumen dan gambar di repositori ini © Alcyone Secure LLP. Rashnova t
 
 <img src="assets/rashnova-icon.png" alt="Rashnova" width="72">
 
-**Alcyone Secure** · Dibuat di Bengaluru, India · [alcyonesecure.com](https://www.alcyonesecure.com)
+**Alcyone Secure** · Dibuat di Bengaluru, India · [alcyonesecure.in](https://alcyonesecure.in)
 
 *Keamanan bukan hanya pencegahan. Keamanan adalah akuntabilitas.*
 

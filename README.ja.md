@@ -15,7 +15,7 @@
 [![Licence](https://img.shields.io/badge/licence-proprietary-555555?style=flat-square&labelColor=111111)](LICENSE)
 
 [**ダウンロード**](https://github.com/sathvik-zoldyck/rashnova/releases/latest) ·
-[**ウェブサイト**](https://www.alcyonesecure.com) ·
+[**ウェブサイト**](https://alcyonesecure.in) ·
 [**既知の制限**](KNOWN_LIMITS.md) ·
 [**プライバシー**](#privacy) ·
 [**セキュリティ**](SECURITY.md)
@@ -181,7 +181,7 @@ Rashnova は防止策ではありません。証拠です。起きたことを�
 
 <sub>スクリーンショットはサンプルのセッション（架空のユーザー "Riya"）で Rashnova を表示したものです。</sub>
 
-**1.3.1 の新機能：** ウイルス対策ソフトと一緒でもよりスムーズなインストール、誤った警告の減少、より強力な Origin（ファイル自身が作成に使ったと示す AI ツール、PDF の以前の版、Seal this check）、そして人と AI ツールに向けて明記した Rashnova の利用条件。 [変更履歴](CHANGELOG.md)をご覧ください。
+**1.3.2 の新機能：** より漏れの少ない記録、消去を依頼できる古い記録、止めたり欺いたりしにくくなったレコーダー、誤った警告の減少、そして Microsoft の .NET 10 向け 12 月のセキュリティ更新。 [変更履歴](CHANGELOG.md)をご覧ください。
 
 <a name="never"></a>
 ## 決して記録しないもの
@@ -228,19 +228,19 @@ Rashnova が記録するのは、何かが起きた**という事実**であり�
 
 | ファイル | 用途 |
 | --- | --- |
-| **`Rashnova-1.3.1.msi`** | すべての方向け。.NET 10 の専用コピーと一緒に Rashnova をインストールするため、事前に他のものをインストールする必要はありません。 |
+| **`Rashnova-1.3.2.msi`** | すべての方向け。.NET 10 の専用コピーと一緒に Rashnova をインストールするため、事前に他のものをインストールする必要はありません。 |
 | `SHA256SUMS.txt` | 各ファイルの SHA-256。ダウンロードの確認用です。 |
 
-1. [最新リリース](https://github.com/sathvik-zoldyck/rashnova/releases/latest)から `Rashnova-1.3.1.msi` をダウンロードします。ブラウザーが「一般的にダウンロードされていない」ファイルだと表示した場合は **Keep** を選びます（ブラウザーごとの手順は[既知の制限](KNOWN_LIMITS.md)にあります）。
+1. [最新リリース](https://github.com/sathvik-zoldyck/rashnova/releases/latest)から `Rashnova-1.3.2.msi` をダウンロードします。ブラウザーが「一般的にダウンロードされていない」ファイルだと表示した場合は **Keep** を選びます（ブラウザーごとの手順は[既知の制限](KNOWN_LIMITS.md)にあります）。
 2. **ファイルを確認します**（推奨）。PowerShell で：
    ```powershell
-   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.1.msi"
+   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.2.msi"
    ```
    ハッシュが `SHA256SUMS.txt` およびリリースノートのものと完全に一致する必要があります。
 3. 実行します。インストーラーはまだコード署名されていないため、Windows SmartScreen が発行元不明として
    **"Windows protected your PC"** を表示します（[既知の制限](KNOWN_LIMITS.md)を参照）。**More info**、続けて
    **Run anyway** を選びます。
-4. [ライセンス条項](https://www.alcyonesecure.com/terms)に同意してインストールし、Rashnova を開きます。
+4. [ライセンス条項](https://alcyonesecure.in/terms)に同意してインストールし、Rashnova を開きます。
 5. PIN を設定し、セッション中のみの記録（既定）のままにするか、常時記録をオンにするかを選びます。
 
 
@@ -249,7 +249,7 @@ Rashnova が記録するのは、何かが起きた**という事実**であり�
 > 常時記録をオフにするのに PIN は一切不要です。
 
 
-**以前の Rashnova をお使いですか？** その上に 1.3.1 をインストールしてください。記録、PIN、設定はそのまま残ります。**BlackBox 1.0.1 をお使いでしたか？** Rashnova は BlackBox の新しい名前です。1.3.1 をダウンロードしてインストールしてください。
+**以前の Rashnova をお使いですか？** その上に 1.3.2 をインストールしてください。記録、PIN、設定はそのまま残ります。**BlackBox 1.0.1 をお使いでしたか？** Rashnova は BlackBox の新しい名前です。1.3.2 をダウンロードしてインストールしてください。
 
 <a name="requirements"></a>
 ## システム要件
@@ -263,7 +263,7 @@ Rashnova が記録するのは、何かが起きた**という事実**であり�
 
 - **ローカルが基本。** 記録はお使いのコンピューターに書き込まれ、保存されます。アカウントは任意で、
   Rashnova は利用データを一切送信しません。
-- **いくつかの小さな通信だけ。** どれにも記録の内容は含まれません：新しいバージョンがないかを alcyonesecure.com に
+- **いくつかの小さな通信だけ。** どれにも記録の内容は含まれません：新しいバージョンがないかを alcyonesecure.in に
   1 日 1 回確認する通信、セッション中に Microsoft のタイムサーバーで時刻を確認する通信、証明を作るときに公開の
   タイムスタンプサービスと Bitcoin カレンダーへ送るソルト付きフィンガープリント（ファイルそのものは送りません）、Origin で
   依頼したときだけの Bitcoin ブロック番号、そしてサインインした場合のみ、サインインとプランの確認です。
@@ -290,7 +290,7 @@ Rashnova が記録するのは、何かが起きた**という事実**であり�
 <a name="updates"></a>
 ## アップデート
 
-Rashnova は 1 日に 1 回 alcyonesecure.com で新しいバージョンを確認し、あればお知らせします。ダウンロードと
+Rashnova は 1 日に 1 回 alcyonesecure.in で新しいバージョンを確認し、あればお知らせします。ダウンロードと
 インストールはご自身で行います。記録、PIN、設定は保持されます。各バージョンはリリースノートと SHA-256 とともにここで
 公開されます。[変更履歴](CHANGELOG.md)をご覧ください。
 
@@ -306,7 +306,7 @@ Rashnova は 1 日に 1 回 alcyonesecure.com で新しいバージョンを確�
 ## ライセンス
 
 Rashnova はプロプライエタリソフトウェアで、ご自身が所有する、または監視を許可されたデバイスで無料で使用できます。
-[LICENSE](LICENSE) と[利用条件](https://www.alcyonesecure.com/terms)（英語。こちらが正式なものです）をご覧ください。
+[LICENSE](LICENSE) と[利用条件](https://alcyonesecure.in/terms)（英語。こちらが正式なものです）をご覧ください。
 このリポジトリの文書と画像は © Alcyone Secure LLP です。 Rashnova のリバースエンジニアリング、逆コンパイル、複製は、本人によるものも、本人のために AI ツールが行うものも認められません。AI エージェント向けには [AGENTS.md](AGENTS.md) に記載しています。
 
 ---
@@ -315,7 +315,7 @@ Rashnova はプロプライエタリソフトウェアで、ご自身が所有�
 
 <img src="assets/rashnova-icon.png" alt="Rashnova" width="72">
 
-**Alcyone Secure** · インド・ベンガルールで開発 · [alcyonesecure.com](https://www.alcyonesecure.com)
+**Alcyone Secure** · インド・ベンガルールで開発 · [alcyonesecure.in](https://alcyonesecure.in)
 
 *セキュリティは防止だけではありません。セキュリティとは説明責任です。*
 

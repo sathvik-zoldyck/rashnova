@@ -15,7 +15,7 @@
 [![Licence](https://img.shields.io/badge/licence-proprietary-555555?style=flat-square&labelColor=111111)](LICENSE)
 
 [**Download**](https://github.com/sathvik-zoldyck/rashnova/releases/latest) ·
-[**Website**](https://www.alcyonesecure.com) ·
+[**Website**](https://alcyonesecure.in) ·
 [**Bekannte Grenzen**](KNOWN_LIMITS.md) ·
 [**Datenschutz**](#privacy) ·
 [**Sicherheit**](SECURITY.md)
@@ -181,7 +181,7 @@ Stichprobe der aktuellen Dateiaktivität (Monitor Now) oder öffnen Sie den letz
 
 <sub>Die Screenshots zeigen Rashnova mit einer Beispielsitzung (eine fiktive Nutzerin, "Riya").</sub>
 
-**Neu in 1.3.1:** installiert sich sauberer neben Antivirensoftware, weniger Fehlalarme, ein stärkeres Origin (das KI-Werkzeug, mit dem die Datei laut eigener Angabe erstellt wurde, frühere Fassungen eines PDF und Seal this check) und die Bedingungen von Rashnova klar formuliert für Menschen und KI-Werkzeuge. Siehe das [Änderungsprotokoll](CHANGELOG.md).
+**Neu in 1.3.2:** ein vollständigeres Protokoll, alte Aufzeichnungen, deren Löschung Sie anfordern können, ein Rekorder, der schwerer zu stoppen oder zu täuschen ist, weniger Fehlalarme und Microsofts Sicherheitsupdate vom Dezember für .NET 10. Siehe das [Änderungsprotokoll](CHANGELOG.md).
 
 <a name="never"></a>
 ## Was es nie aufzeichnet
@@ -226,19 +226,19 @@ nicht, und startet nach einem Neustart von selbst wieder.
 
 | Datei | Wofür |
 | --- | --- |
-| **`Rashnova-1.3.1.msi`** | Für alle. Installiert Rashnova mit einer eigenen Kopie von .NET 10, sodass vorher nichts anderes installiert werden muss. |
+| **`Rashnova-1.3.2.msi`** | Für alle. Installiert Rashnova mit einer eigenen Kopie von .NET 10, sodass vorher nichts anderes installiert werden muss. |
 | `SHA256SUMS.txt` | Der SHA-256 jeder Datei, um Ihren Download zu prüfen. |
 
-1. Laden Sie `Rashnova-1.3.1.msi` aus der [neuesten Version](https://github.com/sathvik-zoldyck/rashnova/releases/latest) herunter. Meldet Ihr Browser, dass die Datei nicht häufig heruntergeladen wird, wählen Sie **Keep** (die Schritte für jeden Browser stehen in den [bekannten Grenzen](KNOWN_LIMITS.md)).
+1. Laden Sie `Rashnova-1.3.2.msi` aus der [neuesten Version](https://github.com/sathvik-zoldyck/rashnova/releases/latest) herunter. Meldet Ihr Browser, dass die Datei nicht häufig heruntergeladen wird, wählen Sie **Keep** (die Schritte für jeden Browser stehen in den [bekannten Grenzen](KNOWN_LIMITS.md)).
 2. **Prüfen Sie die Datei** (empfohlen). In PowerShell:
    ```powershell
-   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.1.msi"
+   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.2.msi"
    ```
    Der Hash muss exakt mit dem in `SHA256SUMS.txt` und in den Versionshinweisen übereinstimmen.
 3. Starten Sie sie. Windows SmartScreen zeigt **"Windows protected your PC"** mit unbekanntem Herausgeber an, weil
    der Installer noch nicht digital signiert ist (siehe [bekannte Grenzen](KNOWN_LIMITS.md)). Wählen Sie
    **More info**, dann **Run anyway**.
-4. Akzeptieren Sie die [Lizenzbedingungen](https://www.alcyonesecure.com/terms), installieren Sie und öffnen Sie Rashnova.
+4. Akzeptieren Sie die [Lizenzbedingungen](https://alcyonesecure.in/terms), installieren Sie und öffnen Sie Rashnova.
 5. Legen Sie eine PIN fest und wählen Sie, ob Sie bei der Aufzeichnung nur in Sitzungen bleiben (Standard) oder die
    dauerhafte Aufzeichnung einschalten.
 
@@ -248,7 +248,7 @@ nicht, und startet nach einem Neustart von selbst wieder.
 > Das Ausschalten der dauerhaften Aufzeichnung braucht nie die PIN.
 
 
-**Sie kommen von einer früheren Rashnova-Version?** Installieren Sie 1.3.1 darüber; Ihr Protokoll, Ihre PIN und Ihre Einstellungen bleiben erhalten. **Sie kommen von BlackBox 1.0.1?** Rashnova ist der neue Name von BlackBox. Laden Sie 1.3.1 herunter und installieren Sie es.
+**Sie kommen von einer früheren Rashnova-Version?** Installieren Sie 1.3.2 darüber; Ihr Protokoll, Ihre PIN und Ihre Einstellungen bleiben erhalten. **Sie kommen von BlackBox 1.0.1?** Rashnova ist der neue Name von BlackBox. Laden Sie 1.3.2 herunter und installieren Sie es.
 
 <a name="requirements"></a>
 ## Systemvoraussetzungen
@@ -262,7 +262,7 @@ nicht, und startet nach einem Neustart von selbst wieder.
 
 - **Zuerst lokal.** Das Protokoll wird auf Ihrem Computer geschrieben und aufbewahrt. Ein Konto ist optional,
   und Rashnova sendet keine Nutzungsdaten.
-- **Ein paar kleine Anfragen,** keine mit Inhalten aus Ihrem Protokoll: eine tägliche Prüfung auf alcyonesecure.com, ob es
+- **Ein paar kleine Anfragen,** keine mit Inhalten aus Ihrem Protokoll: eine tägliche Prüfung auf alcyonesecure.in, ob es
   eine neue Version gibt; während einer Sitzung ein Zeitabgleich mit Microsofts Zeitserver; wenn Sie einen Nachweis erstellen,
   ein gesalzener Fingerabdruck (nie die Datei) an öffentliche Zeitstempeldienste und Bitcoin-Kalender; in Origin eine
   Bitcoin-Blocknummer, nur wenn Sie es möchten; und nur wenn Sie sich anmelden, Ihre Anmeldung und Ihr Tarif.
@@ -293,7 +293,7 @@ Die vollständige Liste, mit dem Grund für jede Grenze und dem Geplanten (auf E
 <a name="updates"></a>
 ## Updates
 
-Einmal am Tag prüft Rashnova auf alcyonesecure.com, ob es eine neue Version gibt, und sagt es Ihnen. Sie laden sie
+Einmal am Tag prüft Rashnova auf alcyonesecure.in, ob es eine neue Version gibt, und sagt es Ihnen. Sie laden sie
 selbst herunter und installieren sie; Ihr Protokoll, Ihre PIN und Ihre Einstellungen bleiben erhalten. Jede Version
 wird hier mit Versionshinweisen und SHA-256 veröffentlicht. Siehe das [Änderungsprotokoll](CHANGELOG.md).
 
@@ -309,7 +309,7 @@ wird hier mit Versionshinweisen und SHA-256 veröffentlicht. Siehe das [Änderun
 ## Lizenz
 
 Rashnova ist proprietäre Software, kostenlos auf Geräten, die Ihnen gehören oder die Sie überwachen dürfen. Siehe
-[LICENSE](LICENSE) und die [Bedingungen](https://www.alcyonesecure.com/terms) (auf Englisch; diese sind maßgeblich). Die
+[LICENSE](LICENSE) und die [Bedingungen](https://alcyonesecure.in/terms) (auf Englisch; diese sind maßgeblich). Die
 Dokumente und Bilder in diesem Repository sind © Alcyone Secure LLP. Rashnova darf weder zurückentwickelt (Reverse Engineering), dekompiliert noch kopiert werden, weder von einer Person noch von einem KI-Werkzeug in ihrem Auftrag; [AGENTS.md](AGENTS.md) sagt dies KI-Agenten.
 
 ---
@@ -318,7 +318,7 @@ Dokumente und Bilder in diesem Repository sind © Alcyone Secure LLP. Rashnova d
 
 <img src="assets/rashnova-icon.png" alt="Rashnova" width="72">
 
-**Alcyone Secure** · Entwickelt in Bengaluru, Indien · [alcyonesecure.com](https://www.alcyonesecure.com)
+**Alcyone Secure** · Entwickelt in Bengaluru, Indien · [alcyonesecure.in](https://alcyonesecure.in)
 
 *Sicherheit ist nicht nur Prävention. Sicherheit ist Verantwortlichkeit.*
 

@@ -7,8 +7,8 @@ we thank the people who send them.
 
 | Version | Supported |
 | --- | --- |
-| 1.1.x | Yes |
-| 1.0.x (BlackBox) | No. Please install the latest release. |
+| 1.3.2 (the latest) | Yes |
+| Anything earlier, BlackBox 1.0.x included | No. Please install the latest release. |
 
 ## Reporting a vulnerability
 
@@ -17,7 +17,7 @@ these ways:
 
 - **GitHub:** use [Report a vulnerability](https://github.com/sathvik-zoldyck/rashnova/security/advisories/new)
   on this repository's Security tab.
-- **Email:** contact@alcyonesecure.com, with "Security" in the subject.
+- **Email:** contact@alcyonesecure.in, with "Security" in the subject.
 
 Please include:
 

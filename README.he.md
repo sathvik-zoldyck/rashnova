@@ -15,7 +15,7 @@
 [![Licence](https://img.shields.io/badge/licence-proprietary-555555?style=flat-square&labelColor=111111)](LICENSE)
 
 [**הורדה**](https://github.com/sathvik-zoldyck/rashnova/releases/latest) ·
-[**אתר**](https://www.alcyonesecure.com) ·
+[**אתר**](https://alcyonesecure.in) ·
 [**מגבלות ידועות**](KNOWN_LIMITS.md) ·
 [**פרטיות**](#privacy) ·
 [**אבטחה**](SECURITY.md)
@@ -176,7 +176,7 @@ Rashnova אינו מניעה. הוא ראיה, כדי שאפשר יהיה לבד
 
 <sub>צילומי המסך מציגים את Rashnova עם סשן לדוגמה (משתמשת בדויה, "Riya").</sub>
 
-**חדש ב-1.3.1:** התקנה חלקה יותר לצד תוכנות אנטי-וירוס, פחות התראות שווא, Origin חזק יותר (כלי ה-AI שלפי הקובץ שימש ליצירתו, גרסאות קודמות של PDF, ו-Seal this check), ותנאי Rashnova מנוסחים בבירור לבני אדם ולכלי AI. ראו את [יומן השינויים](CHANGELOG.md).
+**חדש ב-1.3.2:** רישום מלא יותר, הקלטות ישנות שאפשר לבקש למחוק, מקליט שקשה יותר לעצור או להטעות, פחות התראות שווא, ועדכון האבטחה של Microsoft לחודש דצמבר עבור .NET 10. ראו את [יומן השינויים](CHANGELOG.md).
 
 <a name="never"></a>
 ## מה הוא לעולם לא מתעד
@@ -221,18 +221,18 @@ Rashnova מתעד **שמשהו** קרה, לא מה היה על המסך. הוא 
 
 | קובץ | למי |
 | --- | --- |
-| **`Rashnova-1.3.1.msi`** | לכולם. מתקין את Rashnova עם עותק משלו של .NET 10, כך שאין צורך להתקין שום דבר אחר קודם. |
+| **`Rashnova-1.3.2.msi`** | לכולם. מתקין את Rashnova עם עותק משלו של .NET 10, כך שאין צורך להתקין שום דבר אחר קודם. |
 | `SHA256SUMS.txt` | ה-SHA-256 של כל קובץ, לבדיקת ההורדה. |
 
-1. הורידו את `Rashnova-1.3.1.msi` מ[הגרסה האחרונה](https://github.com/sathvik-zoldyck/rashnova/releases/latest). אם הדפדפן אומר שהקובץ אינו מורד לעתים קרובות, בחרו **Keep** (השלבים לכל דפדפן נמצאים ב[מגבלות ידועות](KNOWN_LIMITS.md)).
+1. הורידו את `Rashnova-1.3.2.msi` מ[הגרסה האחרונה](https://github.com/sathvik-zoldyck/rashnova/releases/latest). אם הדפדפן אומר שהקובץ אינו מורד לעתים קרובות, בחרו **Keep** (השלבים לכל דפדפן נמצאים ב[מגבלות ידועות](KNOWN_LIMITS.md)).
 2. **בדקו את הקובץ** (מומלץ). ב-PowerShell:
    ```powershell
-   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.1.msi"
+   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.2.msi"
    ```
    ה-hash חייב להיות זהה בדיוק לזה שב-`SHA256SUMS.txt` ובהערות הגרסה.
 3. הריצו אותו. Windows SmartScreen מציג **"Windows protected your PC"** עם מפרסם לא ידוע, כי קובץ ההתקנה עדיין
    אינו חתום דיגיטלית (ראו [מגבלות ידועות](KNOWN_LIMITS.md)). בחרו **More info**, ואז **Run anyway**.
-4. אשרו את [תנאי הרישיון](https://www.alcyonesecure.com/terms), התקינו ופתחו את Rashnova.
+4. אשרו את [תנאי הרישיון](https://alcyonesecure.in/terms), התקינו ופתחו את Rashnova.
 5. הגדירו PIN, ובחרו אם להישאר עם הקלטה רק בסשנים (ברירת המחדל) או להפעיל הקלטה רציפה.
 
 </div>
@@ -243,7 +243,7 @@ Rashnova מתעד **שמשהו** קרה, לא מה היה על המסך. הוא 
 
 <div dir="rtl">
 
-**מגיעים מגרסה קודמת של Rashnova?** התקינו את 1.3.1 מעליה; הרישום, ה-PIN וההגדרות נשמרים. **מגיעים מ-BlackBox 1.0.1?** Rashnova הוא השם החדש של BlackBox. הורידו והתקינו את 1.3.1.
+**מגיעים מגרסה קודמת של Rashnova?** התקינו את 1.3.2 מעליה; הרישום, ה-PIN וההגדרות נשמרים. **מגיעים מ-BlackBox 1.0.1?** Rashnova הוא השם החדש של BlackBox. הורידו והתקינו את 1.3.2.
 
 <a name="requirements"></a>
 ## דרישות מערכת
@@ -257,7 +257,7 @@ Rashnova מתעד **שמשהו** קרה, לא מה היה על המסך. הוא 
 
 - **קודם כול מקומי.** הרישום נכתב ונשמר במחשב שלכם. חשבון הוא אופציונלי, ו-Rashnova אינו שולח נתוני
   שימוש.
-- **כמה בקשות קטנות,** ואף אחת מהן אינה כוללת דבר מהרישום שלכם: בדיקה יומית ב-alcyonesecure.com אם יש גרסה חדשה;
+- **כמה בקשות קטנות,** ואף אחת מהן אינה כוללת דבר מהרישום שלכם: בדיקה יומית ב-alcyonesecure.in אם יש גרסה חדשה;
   במהלך הפעלה, בדיקת השעה מול שרת הזמן של Microsoft; כשאתם יוצרים הוכחה, טביעת אצבע ממולחת (אף פעם לא הקובץ)
   לשירותי חותמות זמן ציבוריים וללוחות של Bitcoin; ב-Origin, מספר בלוק של Bitcoin, רק כשאתם מבקשים; ורק אם אתם
   מתחברים, ההתחברות והתוכנית שלכם.
@@ -283,7 +283,7 @@ Rashnova מתעד **שמשהו** קרה, לא מה היה על המסך. הוא 
 <a name="updates"></a>
 ## עדכונים
 
-פעם ביום Rashnova בודק ב-alcyonesecure.com אם יש גרסה חדשה ומודיע לכם. אתם מורידים ומתקינים אותה בעצמכם;
+פעם ביום Rashnova בודק ב-alcyonesecure.in אם יש גרסה חדשה ומודיע לכם. אתם מורידים ומתקינים אותה בעצמכם;
 הרישום, ה-PIN וההגדרות שלכם נשמרים. כל גרסה מתפרסמת כאן עם הערות הגרסה וה-SHA-256 שלה. ראו את
 [יומן השינויים](CHANGELOG.md).
 
@@ -299,7 +299,7 @@ Rashnova מתעד **שמשהו** קרה, לא מה היה על המסך. הוא 
 ## רישיון
 
 Rashnova הוא תוכנה קניינית, חינמית לשימוש במכשירים שבבעלותכם או שאתם מורשים לנטר. ראו [LICENSE](LICENSE)
-ואת [התנאים](https://www.alcyonesecure.com/terms) (באנגלית; הם הקובעים). המסמכים והתמונות במאגר זה הם © Alcyone Secure LLP. אסור לבצע הנדסה הפוכה, דה-קומפילציה או העתקה של Rashnova, לא על ידי אדם ולא על ידי כלי AI עבורו; [AGENTS.md](AGENTS.md) אומר זאת לסוכני AI.
+ואת [התנאים](https://alcyonesecure.in/terms) (באנגלית; הם הקובעים). המסמכים והתמונות במאגר זה הם © Alcyone Secure LLP. אסור לבצע הנדסה הפוכה, דה-קומפילציה או העתקה של Rashnova, לא על ידי אדם ולא על ידי כלי AI עבורו; [AGENTS.md](AGENTS.md) אומר זאת לסוכני AI.
 
 </div>
 
@@ -309,7 +309,7 @@ Rashnova הוא תוכנה קניינית, חינמית לשימוש במכשי�
 
 <img src="assets/rashnova-icon.png" alt="Rashnova" width="72">
 
-**Alcyone Secure** · נבנה בבנגלור, הודו · [alcyonesecure.com](https://www.alcyonesecure.com)
+**Alcyone Secure** · נבנה בבנגלור, הודו · [alcyonesecure.in](https://alcyonesecure.in)
 
 *אבטחה היא לא רק מניעה. אבטחה היא אחריותיות.*
 

@@ -1,6 +1,6 @@
-# Rashnova 1.3.1: known limits
+# Rashnova 1.3.2: known limits
 
-What Rashnova 1.3.1 does not do, or does not do yet. Each entry says what the limit is, why, and
+What Rashnova 1.3.2 does not do, or does not do yet. Each entry says what the limit is, why, and
 what is planned. We publish this so you can decide with the facts; if a limit changes, it changes
 here first.
 
@@ -34,13 +34,13 @@ Some antivirus programs, Microsoft Defender among them, flagged the 1.3.0 instal
 quarantined the copy of it that Windows keeps to update or remove a program. Windows then cannot
 replace 1.3.0 and asks for "Rashnova-1.3.0.msi". Choose Cancel; nothing is changed. Restore the
 quarantined file in your antivirus (in Windows Security: Virus & threat protection, Protection
-history, then Restore), and install 1.3.1 again. Your record, PIN and settings are kept.
+history, then Restore), and install 1.3.2 again. Your record, PIN and settings are kept.
 *Why:* Windows needs the installer of the version it is replacing.
-*Planned:* 1.3.1 ships without the obfuscation that made antivirus programs suspicious, so later
+*Planned:* since 1.3.1 Rashnova ships without the obfuscation that made antivirus programs suspicious, so later
 updates should not meet this.
 
 **Windows only, 64-bit.**
-Rashnova 1.3.1 is built for 64-bit Windows 10 and 11, and has been tested on Windows 10.
+Rashnova 1.3.2 is built for 64-bit Windows 10 and 11, and has been tested on Windows 10.
 It brings its own copy of Microsoft's .NET 10, used only by Rashnova: nothing else is
 downloaded during setup, and nothing else needs to be installed first.
 *Planned:* nothing announced for other systems in this version.
@@ -93,6 +93,27 @@ setting to PowerShell started after it is turned on.
 *Why:* that is how Windows' script logging works, and keeping it off between sessions keeps
 scripts, which can contain passwords, out of Windows' log when nobody is watching.
 *Planned:* nothing; this is a deliberate trade.
+
+**PowerShell 7's scripts are not logged, only its commands.**
+Rashnova reads the scripts of the PowerShell that comes with Windows. PowerShell 7, which is installed
+separately, is recorded when it starts, with the command that started it, but not the text of the
+scripts it runs.
+*Why:* PowerShell 7 has its own setting for script logging, which Rashnova does not change.
+*Planned:* nothing yet.
+
+**A password typed as part of a command is recorded with it.**
+Rashnova records a program's command line and a PowerShell script as they were typed. If someone puts
+a password in one, it stands in the record, which only this computer's administrators can open.
+*Why:* the record keeps what was run, unchanged.
+*Planned:* nothing yet.
+
+**Old recordings are cleared only when you ask, and it takes seven days.**
+What is recorded after a session is kept until you decide. Once it is past its keeping time, Settings,
+Privacy and data, lets you ask for it to be cleared, with your PIN. Nothing is deleted for seven days,
+a notification says so every day, and "Keep them" stops it without a PIN. Recent recordings cannot be
+cleared this way, and a file that does not read as whole is left where it is.
+*Why:* the wait gives you time to notice a request that was not yours.
+*Planned:* nothing; this is deliberate.
 
 **USB storage blocking stops USB drives, not every way to move files.**
 When you switch it on, memory sticks and external disks, including fast USB 3 drives, no longer
@@ -147,7 +168,7 @@ without an account. The cloud copy and the Personal plan appear in the app as co
 ## Updates
 
 **Updates are not installed automatically.**
-Once a day the app checks alcyonesecure.com for a newer version and, when there is one, says
+Once a day the app checks alcyonesecure.in for a newer version and, when there is one, says
 so in the app and in the tray, with what changed and the file's SHA-256; you download and install
 it yourself. Settings has Check now. Your record, PIN and settings are kept across an
 update. Security fixes to Rashnova's copy of .NET come with Rashnova updates, not through

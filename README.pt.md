@@ -15,7 +15,7 @@
 [![Licence](https://img.shields.io/badge/licence-proprietary-555555?style=flat-square&labelColor=111111)](LICENSE)
 
 [**Baixar**](https://github.com/sathvik-zoldyck/rashnova/releases/latest) ·
-[**Site**](https://www.alcyonesecure.com) ·
+[**Site**](https://alcyonesecure.in) ·
 [**Limites conhecidos**](KNOWN_LIMITS.md) ·
 [**Privacidade**](#privacy) ·
 [**Segurança**](SECURITY.md)
@@ -179,7 +179,7 @@ de arquivos ao vivo (Monitor Now) ou abra o último relatório.
 
 <sub>As capturas mostram o Rashnova com uma sessão de exemplo (uma usuária fictícia, "Riya").</sub>
 
-**Novidades da 1.3.1:** instala-se com menos problemas junto a antivírus, menos alertas falsos, um Origin mais forte (a ferramenta de IA com que o arquivo diz ter sido feito, as versões anteriores de um PDF e Seal this check) e os termos do Rashnova ditos com clareza para pessoas e ferramentas de IA. Veja o [registro de alterações](CHANGELOG.md).
+**Novidades da 1.3.2:** um registro mais completo, gravações antigas que você pode pedir para apagar, um gravador mais difícil de parar ou enganar, menos alertas falsos e a atualização de segurança de dezembro da Microsoft para o .NET 10. Veja o [registro de alterações](CHANGELOG.md).
 
 <a name="never"></a>
 ## O que ele nunca registra
@@ -224,19 +224,19 @@ não, e volta a iniciar sozinho depois de uma reinicialização.
 
 | Arquivo | Para quem |
 | --- | --- |
-| **`Rashnova-1.3.1.msi`** | Para todos. Instala o Rashnova com a sua própria cópia do .NET 10, então não é preciso instalar mais nada antes. |
+| **`Rashnova-1.3.2.msi`** | Para todos. Instala o Rashnova com a sua própria cópia do .NET 10, então não é preciso instalar mais nada antes. |
 | `SHA256SUMS.txt` | O SHA-256 de cada arquivo, para verificar o seu download. |
 
-1. Baixe `Rashnova-1.3.1.msi` da [versão mais recente](https://github.com/sathvik-zoldyck/rashnova/releases/latest). Se o seu navegador disser que o arquivo não é baixado com frequência, escolha **Keep** (os passos para cada navegador estão nos [limites conhecidos](KNOWN_LIMITS.md)).
+1. Baixe `Rashnova-1.3.2.msi` da [versão mais recente](https://github.com/sathvik-zoldyck/rashnova/releases/latest). Se o seu navegador disser que o arquivo não é baixado com frequência, escolha **Keep** (os passos para cada navegador estão nos [limites conhecidos](KNOWN_LIMITS.md)).
 2. **Verifique o arquivo** (recomendado). No PowerShell:
    ```powershell
-   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.1.msi"
+   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.2.msi"
    ```
    O hash deve ser exatamente igual ao de `SHA256SUMS.txt` e ao das notas de versão.
 3. Execute-o. O Windows SmartScreen mostra **"Windows protected your PC"** com um editor desconhecido, porque o
    instalador ainda não tem assinatura digital (veja os [limites conhecidos](KNOWN_LIMITS.md)). Escolha
    **More info** e depois **Run anyway**.
-4. Aceite os [termos de licença](https://www.alcyonesecure.com/terms), instale e abra o Rashnova.
+4. Aceite os [termos de licença](https://alcyonesecure.in/terms), instale e abra o Rashnova.
 5. Defina um PIN e escolha se mantém a gravação só em sessões (o padrão) ou se liga a gravação contínua.
 
 
@@ -245,7 +245,7 @@ não, e volta a iniciar sozinho depois de uma reinicialização.
 > Desligar a gravação contínua nunca pede o PIN.
 
 
-**Vem de uma versão anterior do Rashnova?** Instale o 1.3.1 por cima; o seu registro, PIN e configurações são mantidos. **Vem do BlackBox 1.0.1?** Rashnova é o novo nome do BlackBox. Baixe e instale o 1.3.1.
+**Vem de uma versão anterior do Rashnova?** Instale o 1.3.2 por cima; o seu registro, PIN e configurações são mantidos. **Vem do BlackBox 1.0.1?** Rashnova é o novo nome do BlackBox. Baixe e instale o 1.3.2.
 
 <a name="requirements"></a>
 ## Requisitos do sistema
@@ -259,7 +259,7 @@ não, e volta a iniciar sozinho depois de uma reinicialização.
 
 - **Primeiro, local.** O registro é gravado e guardado no seu computador. A conta é opcional, e o Rashnova não
   envia dados de uso.
-- **Algumas pequenas solicitações,** nenhuma com nada do seu registro: uma verificação diária em alcyonesecure.com de uma
+- **Algumas pequenas solicitações,** nenhuma com nada do seu registro: uma verificação diária em alcyonesecure.in de uma
   versão nova; durante uma sessão, uma verificação da hora com o servidor de hora da Microsoft; ao fazer uma prova, uma
   impressão digital com sal (nunca o arquivo) para serviços públicos de carimbo de tempo e calendários do Bitcoin; no Origin,
   um número de bloco do Bitcoin, só quando você pede; e, só se você entrar na conta, o seu login e o seu plano.
@@ -290,7 +290,7 @@ A lista completa, com o motivo de cada limite e o que está planejado (em inglê
 <a name="updates"></a>
 ## Atualizações
 
-Uma vez por dia o Rashnova verifica em alcyonesecure.com se há uma versão nova e avisa você. Você mesmo baixa e
+Uma vez por dia o Rashnova verifica em alcyonesecure.in se há uma versão nova e avisa você. Você mesmo baixa e
 instala; o seu registro, o seu PIN e as suas configurações são mantidos. Cada versão é publicada aqui com as suas notas e
 o seu SHA-256. Veja o [histórico de alterações](CHANGELOG.md).
 
@@ -306,7 +306,7 @@ o seu SHA-256. Veja o [histórico de alterações](CHANGELOG.md).
 ## Licença
 
 O Rashnova é software proprietário, gratuito para uso em dispositivos que são seus ou que você está autorizado a
-monitorar. Veja [LICENSE](LICENSE) e os [termos](https://www.alcyonesecure.com/terms) (em inglês; são eles que valem).
+monitorar. Veja [LICENSE](LICENSE) e os [termos](https://alcyonesecure.in/terms) (em inglês; são eles que valem).
 Os documentos e imagens deste repositório são © Alcyone Secure LLP. O Rashnova não pode ser submetido a engenharia reversa, descompilado nem copiado, nem por uma pessoa nem por uma ferramenta de IA em nome dela; o [AGENTS.md](AGENTS.md) diz isso aos agentes de IA.
 
 ---
@@ -315,7 +315,7 @@ Os documentos e imagens deste repositório são © Alcyone Secure LLP. O Rashnov
 
 <img src="assets/rashnova-icon.png" alt="Rashnova" width="72">
 
-**Alcyone Secure** · Feito em Bengaluru, Índia · [alcyonesecure.com](https://www.alcyonesecure.com)
+**Alcyone Secure** · Feito em Bengaluru, Índia · [alcyonesecure.in](https://alcyonesecure.in)
 
 *Segurança não é só prevenção. Segurança é responsabilidade.*
 

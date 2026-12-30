@@ -15,7 +15,7 @@
 [![Licence](https://img.shields.io/badge/licence-proprietary-555555?style=flat-square&labelColor=111111)](LICENSE)
 
 [**Download**](https://github.com/sathvik-zoldyck/rashnova/releases/latest) ·
-[**Website**](https://www.alcyonesecure.com) ·
+[**Website**](https://alcyonesecure.in) ·
 [**Known limits**](KNOWN_LIMITS.md) ·
 [**Privacy**](#privacy) ·
 [**Security**](SECURITY.md)
@@ -184,7 +184,7 @@ proofs. It is read on your computer; nothing is uploaded.
 
 <sub>Screenshots show Rashnova with a sample session (a fictional user, "Riya").</sub>
 
-**New in 1.3.1:** installs more cleanly alongside antivirus software, fewer false alerts, a stronger Origin (the AI tool a file says made it, a PDF's earlier versions, and Seal this check), and Rashnova's terms stated plainly for people and AI tools. See the [changelog](CHANGELOG.md).
+**New in 1.3.2:** a more complete record, old recordings you can ask to have cleared, a recorder that is harder to stop or mislead, fewer false alerts, and Microsoft's December security update for .NET 10. See the [changelog](CHANGELOG.md).
 
 <a name="never"></a>
 ## What it never records
@@ -232,19 +232,19 @@ Rashnova window, and it starts again on its own after a restart.
 
 | File | Use it for |
 | --- | --- |
-| **`Rashnova-1.3.1.msi`** | Everyone. Installs Rashnova with its own copy of .NET 10, so nothing else needs installing first. |
+| **`Rashnova-1.3.2.msi`** | Everyone. Installs Rashnova with its own copy of .NET 10, so nothing else needs installing first. |
 | `SHA256SUMS.txt` | The SHA-256 of each file, to check your download. |
 
-1. Download `Rashnova-1.3.1.msi` from the [latest release](https://github.com/sathvik-zoldyck/rashnova/releases/latest). If your browser says the file isn't commonly downloaded, choose **Keep** (the steps for each browser are in [Known limits](KNOWN_LIMITS.md)).
+1. Download `Rashnova-1.3.2.msi` from the [latest release](https://github.com/sathvik-zoldyck/rashnova/releases/latest). If your browser says the file isn't commonly downloaded, choose **Keep** (the steps for each browser are in [Known limits](KNOWN_LIMITS.md)).
 2. **Check the file** (recommended). In PowerShell:
    ```powershell
-   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.1.msi"
+   Get-FileHash "$env:USERPROFILE\Downloads\Rashnova-1.3.2.msi"
    ```
    The hash must match the one in `SHA256SUMS.txt` and in the release notes, exactly.
 3. Run it. Windows SmartScreen shows **"Windows protected your PC"** with an unknown publisher,
    because the installer is not code-signed yet (see [Known limits](KNOWN_LIMITS.md)). Choose
    **More info**, then **Run anyway**.
-4. Accept the [licence terms](https://www.alcyonesecure.com/terms), install, and open Rashnova.
+4. Accept the [licence terms](https://alcyonesecure.in/terms), install, and open Rashnova.
 5. Set a PIN, and choose whether to keep session-only recording (the default) or switch on
    always-on recording.
 
@@ -254,7 +254,7 @@ Rashnova window, and it starts again on its own after a restart.
 > Switching always-on recording off never needs the PIN.
 
 
-**Coming from an earlier Rashnova?** Install 1.3.1 over it; your record, PIN and settings are kept. **Coming from BlackBox 1.0.1?** Rashnova is BlackBox's new name. Download and install 1.3.1.
+**Coming from an earlier Rashnova?** Install 1.3.2 over it; your record, PIN and settings are kept. **Coming from BlackBox 1.0.1?** Rashnova is BlackBox's new name. Download and install 1.3.2.
 
 <a name="requirements"></a>
 ## System requirements
@@ -269,7 +269,7 @@ Rashnova window, and it starts again on its own after a restart.
 - **Local first.** The record is written and kept on your computer. An account is optional, and
   Rashnova sends no usage data.
 - **A few small requests,** none carrying anything from your record: a daily check of
-  alcyonesecure.com for a newer version; during a session, a check of the time against Microsoft's
+  alcyonesecure.in for a newer version; during a session, a check of the time against Microsoft's
   time server; when you make a proof, a salted fingerprint (never the file) to public time stamp
   services and Bitcoin calendars; in Origin, a Bitcoin block number, only when you ask; and, only if
   you sign in, your sign in and plan.
@@ -300,7 +300,7 @@ The full list, with the reason for each and what is planned: **[KNOWN_LIMITS.md]
 <a name="updates"></a>
 ## Updates
 
-Once a day Rashnova checks alcyonesecure.com for a newer version and tells you when there is one.
+Once a day Rashnova checks alcyonesecure.in for a newer version and tells you when there is one.
 You download and install it yourself; your record, PIN and settings are kept. Every version is
 published here, with its release notes and SHA-256. See the [changelog](CHANGELOG.md).
 
@@ -316,7 +316,7 @@ published here, with its release notes and SHA-256. See the [changelog](CHANGELO
 ## Licence
 
 Rashnova is proprietary software, free for use on devices you own or are authorised to monitor.
-See [LICENSE](LICENSE) and the [terms](https://www.alcyonesecure.com/terms). The documents and images
+See [LICENSE](LICENSE) and the [terms](https://alcyonesecure.in/terms). The documents and images
 in this repository are © Alcyone Secure LLP. Rashnova may not be reverse engineered, decompiled or copied, by a person or by an AI tool for them; [AGENTS.md](AGENTS.md) says this for AI agents.
 
 ---
@@ -325,7 +325,7 @@ in this repository are © Alcyone Secure LLP. Rashnova may not be reverse engine
 
 <img src="assets/rashnova-icon.png" alt="Rashnova" width="72">
 
-**Alcyone Secure** · Built in Bengaluru, India · [alcyonesecure.com](https://www.alcyonesecure.com)
+**Alcyone Secure** · Built in Bengaluru, India · [alcyonesecure.in](https://alcyonesecure.in)
 
 *Security is not just prevention. Security is accountability.*
 
